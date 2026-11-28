@@ -1,0 +1,30 @@
+{
+  "apiUrl": "https://warcraft.wiki.gg/api.php",
+  "userAgent": "LoremasterLoreBuilder/0.1 (World of Warcraft addon lore builder)",
+  "delayMs": 1000,
+  "categories": [
+    { "name": "Category:Major characters", "depth": 0 },
+    { "name": "Category:Races", "depth": 0 },
+    { "name": "Category:Factions", "depth": 0 },
+    { "name": "Category:Zones", "depth": 0 },
+    { "name": "Category:Events", "depth": 0 }
+  ],
+  "maxPages": 2000,
+  "maxCharsPerArticle": 6000,
+  "articlesPerFile": 400,
+  "skipSections": [
+    "References",
+    "Notes",
+    "External links",
+    "See also",
+    "Gallery",
+    "Media",
+    "Images",
+    "Videos",
+    "Patch changes",
+    "Patches and hotfixes",
+    "Quotes",
+    "Fan art"
+  ],
+  "outDir": "../Loremaster/Data"
+}
